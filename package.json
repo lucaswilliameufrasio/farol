@@ -1,0 +1,21 @@
+{
+  "name": "farol",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Reporta sujeira e atraso de cada workspace como metadata do Herdr",
+  "bin": {
+    "farol": "./bin/farol"
+  },
+  "scripts": {
+    "dev": "node src/main.ts",
+    "build": "scriptc build src/main.ts -o farol-bin",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/git.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "scriptc": "^0.5.1",
+    "typescript": "^7.0.2"
+  }
+}

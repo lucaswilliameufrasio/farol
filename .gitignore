@@ -1,0 +1,4 @@
+node_modules/
+farol-bin
+*.tmp
+main.ll

@@ -1,0 +1,11 @@
+[Unit]
+Description=Roda o farol a cada minuto
+
+[Timer]
+OnBootSec=30s
+OnUnitActiveSec=60s
+AccuracySec=5s
+Unit=farol.service
+
+[Install]
+WantedBy=timers.target
